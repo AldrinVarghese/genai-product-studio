@@ -1,0 +1,114 @@
+/* Design tokens — from Aldrin Varghese's design system (brand-neutral subset).
+   Tokens = named design values (colours, radii, shadows, timings) so every component stays consistent.
+   Two themes: "glass" (light frosted glass) and "studio" (dark). Motion styles are set by data-motion. */
+
+:root, [data-theme="glass"] {
+  --app-bg: #f4f4f2;
+  --surface: #ffffff;
+  --surface-sunken: #fafaf9;
+  --surface-track: #f0f0ee;
+  --panel: rgba(255,255,255,0.86);
+  --panel-edge: rgba(255,255,255,0.7);
+  --line: #ededed;
+  --ink: #1a1a1a;
+  --ink-body: #333333;
+  --ink-secondary: #6e6e6e;
+  --ink-muted: #969696;
+  --action-primary: #1c1c1c;
+  --action-on-primary: #ffffff;
+  --focus-ring: rgba(95,155,225,0.42);
+  --shadow-panel: inset 0 0 0 1px rgba(255,255,255,0.7), 0 12px 38px -12px rgba(23,32,60,0.2);
+  --shadow-panel-sm: inset 0 0 0 1px rgba(255,255,255,0.7), 0 8px 26px -12px rgba(23,32,60,0.2);
+  --glow-1: rgba(95,155,225,0.20);
+  --glow-2: rgba(124,92,214,0.14);
+  --glow-3: rgba(1,171,166,0.12);
+  --hatch: rgba(0,0,0,0.04);
+}
+
+[data-theme="studio"] {
+  --app-bg: #1f1f1f;
+  --surface: #1c1c1c;
+  --surface-sunken: #252525;
+  --surface-track: #2d2d2d;
+  --panel: rgba(32,32,32,0.86);
+  --panel-edge: rgba(255,255,255,0.06);
+  --line: #393939;
+  --ink: #ffffff;
+  --ink-body: #eeeeee;
+  --ink-secondary: #b3b3b3;
+  --ink-muted: #999999;
+  --action-primary: #ffffff;
+  --action-on-primary: #1c1c1c;
+  --focus-ring: #8a8a8a;
+  --shadow-panel: inset 0 0 0 1px rgba(255,255,255,0.06), 0 18px 40px -16px rgba(0,0,0,0.5);
+  --shadow-panel-sm: inset 0 0 0 1px rgba(255,255,255,0.06), 0 10px 26px -12px rgba(0,0,0,0.5);
+  --glow-1: rgba(66,138,220,0.16);
+  --glow-2: rgba(132,73,228,0.12);
+  --glow-3: rgba(1,171,166,0.10);
+  --hatch: rgba(255,255,255,0.04);
+}
+
+:root {
+  /* Status tones: always fill + border + ink + a word, never colour alone */
+  --tone-blue-bg: rgba(26,99,183,0.10);   --tone-blue-ink: #1a63b7;   --tone-blue-border: rgba(26,99,183,0.28);
+  --tone-amber-bg: rgba(245,165,36,0.16); --tone-amber-ink: #a66e0a;  --tone-amber-border: rgba(245,165,36,0.42);
+  --tone-purple-bg: rgba(124,92,214,0.13);--tone-purple-ink: #6b46c1; --tone-purple-border: rgba(124,92,214,0.32);
+  --tone-green-bg: rgba(31,174,107,0.14); --tone-green-ink: #127848;  --tone-green-border: rgba(31,174,107,0.36);
+  --tone-red-bg: rgba(229,72,77,0.10);    --tone-red-ink: #c43438;    --tone-red-border: rgba(229,72,77,0.32);
+  --tone-grey-bg: rgba(0,0,0,0.04);       --tone-grey-ink: #666666;   --tone-grey-border: rgba(0,0,0,0.12);
+
+  /* Dark KPI cards */
+  --kpi-bg: linear-gradient(135deg,rgb(46,46,46) 0%,rgb(26,26,26) 100%);
+  --kpi-neutral-bg: rgba(255,255,255,0.1); --kpi-neutral-ink: #ffffff;
+  --kpi-red-bg: rgba(229,72,77,0.2);       --kpi-red-ink: #ff8a8d;
+  --kpi-amber-bg: rgba(245,165,36,0.2);    --kpi-amber-ink: #f5b544;
+  --kpi-green-bg: rgba(31,174,107,0.2);    --kpi-green-ink: #4cd38f;
+  --kpi-blue-bg: rgba(66,138,220,0.22);    --kpi-blue-ink: #8bbdf5;
+  --kpi-purple-bg: rgba(124,92,214,0.26);  --kpi-purple-ink: #b9a4ff;
+
+  --chrome: linear-gradient(90deg,rgb(28,28,28) 0%,rgb(44,44,44) 100%);
+  --chrome-divider: rgba(255,255,255,0.22);
+
+  /* AI accents — used sparingly: a label, a thin bar, a 1px border, the sparkle */
+  --grad-ai: linear-gradient(90deg,#8449E4,#428ADC);
+  --grad-blue-teal: linear-gradient(90deg,#1A63B7,#01ABA6);
+  --grad-assistant: linear-gradient(90deg,#3B7BD9 0%,#8E70FF 100%);
+  --grad-assistant-tint: linear-gradient(90deg,#EEF3FF 0%,#F3EFFF 100%);
+  --grad-sparkle: linear-gradient(180deg,rgb(43,43,43),rgb(18,18,18));
+
+  --shadow-kpi: 0 10px 26px -12px rgba(0,0,0,0.5);
+  --shadow-kpi-selected: 0 0 0 2px #FFFFFF, 0 16px 32px -12px rgba(0,0,0,0.6);
+  --shadow-tilt: 0 22px 40px -22px rgba(0,0,0,0.55);
+  --shadow-popover: 0 40px 90px -24px rgba(18,28,60,0.5), 0 0 0 1px rgba(0,0,0,0.06);
+  --shadow-segment-on: 0 2px 8px rgba(0,0,0,0.18);
+  --shadow-card-hover: 0 10px 22px rgba(0,0,0,0.18);
+  --shadow-sparkle-tile: 0 2px 14px rgba(0,0,0,0.24);
+
+  --radius-8: 8px; --radius-9: 9px; --radius-10: 10px; --radius-11: 11px; --radius-12: 12px;
+  --radius-16: 16px; --radius-20: 20px; --radius-full: 999px;
+
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --ease-premium: cubic-bezier(.22,.61,.36,1);
+  --ease-out-expo: cubic-bezier(.16,1,.3,1);
+  --ease-sweep: cubic-bezier(.65,0,.35,1);
+  --dur-fast: 150ms; --dur-base: 200ms; --dur-pop: 260ms; --dur-rise: 300ms; --dur-panel: 340ms;
+}
+
+/* Motion styles: the same markup animates differently by changing these variables */
+:root, [data-motion="premium"] {
+  --m-ease: cubic-bezier(.22,.61,.36,1); --m-dur: 1; --m-dist: 10px; --m-stagger: 40ms; --m-scale: .985; --m-blur: 0px;
+}
+[data-motion="fluid"] {
+  --m-ease: cubic-bezier(.16,1,.3,1); --m-dur: 1.35; --m-dist: 18px; --m-stagger: 60ms; --m-scale: .97; --m-blur: 6px;
+}
+[data-motion="cinematic"] {
+  --m-ease: cubic-bezier(.7,0,.2,1); --m-dur: 1.8; --m-dist: 28px; --m-stagger: 90ms; --m-scale: .94; --m-blur: 10px;
+}
+[data-motion="minimal"] {
+  --m-ease: linear; --m-dur: .6; --m-dist: 0px; --m-stagger: 0ms; --m-scale: 1; --m-blur: 0px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --m-dist: 0px !important; --m-scale: 1 !important; --m-blur: 0px !important; --m-stagger: 0ms !important; }
+  *, *::before, *::after { animation-iteration-count: 1 !important; }
+}

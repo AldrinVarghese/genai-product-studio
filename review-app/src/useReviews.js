@@ -16,11 +16,18 @@ export function useReviews() {
 
   // Whenever decisions change, save them.
   useEffect(() => {
-    localStorage.setItem(KEY, JSON.stringify(decisions))
+    try { localStorage.setItem(KEY, JSON.stringify(decisions)) } catch { /* private mode: keep in memory */ }
   }, [decisions])
 
   // Never change state directly; always create a NEW object (immutability).
-  const decide = (id, value) => setDecisions((prev) => ({ ...prev, [id]: value }))
+  // value = 'approved' | 'rejected' | null (null = undo, back to "not reviewed").
+  const decide = (id, value) =>
+    setDecisions((prev) => {
+      const next = { ...prev }
+      if (value) next[id] = value
+      else delete next[id]
+      return next
+    })
   const reset = () => setDecisions({})
 
   return { decisions, decide, reset }

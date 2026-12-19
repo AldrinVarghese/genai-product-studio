@@ -27,7 +27,7 @@ with AI, keep them consistent, and only spend human review time on images worth 
 | Model/provider abstraction | `pipeline/generators.py` — one `generate()` interface; a free offline `MockGenerator` for demos/tests and an optional real text-to-image provider. Adding a new model = adding one class |
 | Automated quality checks | `pipeline/quality.py` — resolution, aspect ratio, brightness, blur detection, pure-white background and product-fill rules for marketplace main images |
 | Reproducibility | Every image records its prompt, negative prompt, seed and template version in `manifest.json` |
-| Review UI for creators | `review-app/` (React + Vite) — grid of results with QC badges and reasons, filters, search, keyboard shortcuts (← → A R), decisions saved locally, export of approved images |
+| Review UI for creators | `review-app/` (React + Vite) — three layouts (Focus: list + 2x inspect + checks · Gallery · Board by stage), plain-language batch verdict, KPI cards that filter, pipeline progress strip, "How this image was made" (template → prompt → seed → score), keyboard review (← → A R U /), undo, decisions saved locally, export of approved images. Glass (light) and Studio (dark) themes and four motion styles, built on my own design-system tokens (DM Sans, status = colour + word, reduced-motion support) |
 | Tests | `pipeline/tests/` — unit tests for prompts and each quality check |
 
 ## Run it
