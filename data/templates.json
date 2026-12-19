@@ -1,0 +1,38 @@
+{
+  "version": "1.2",
+  "negative_prompt": "blurry, low resolution, watermark, text, logo, extra objects, distorted product, cropped product, duplicate product, harsh shadows",
+  "templates": {
+    "main_image_white": {
+      "description": "Marketplace main image: product alone on pure white, fills most of the frame",
+      "background": "pure white seamless background (RGB 255,255,255)",
+      "style": "clean commercial e-commerce product photography",
+      "lighting": "soft even studio lighting, subtle natural shadow under the product",
+      "camera": "front three-quarter view, 85mm lens, product centered, sharp focus",
+      "rules": { "white_background": true, "min_fill": 0.60 }
+    },
+    "lifestyle_kitchen": {
+      "description": "Lifestyle image: product in a bright home kitchen",
+      "background": "bright modern kitchen counter, blurred background",
+      "style": "warm lifestyle photography, natural and inviting",
+      "lighting": "morning window light from the left",
+      "camera": "eye-level, 50mm lens, shallow depth of field",
+      "rules": { "white_background": false, "min_fill": 0.30 }
+    },
+    "lifestyle_outdoor": {
+      "description": "Lifestyle image: product outdoors in use",
+      "background": "outdoor running track at golden hour, blurred background",
+      "style": "energetic sports lifestyle photography",
+      "lighting": "golden hour sunlight, rim light on the product",
+      "camera": "low angle, 35mm lens, product in sharp focus",
+      "rules": { "white_background": false, "min_fill": 0.30 }
+    },
+    "lifestyle_desk": {
+      "description": "Lifestyle image: product on a tidy work desk",
+      "background": "minimal wooden desk with a laptop and plant, blurred background",
+      "style": "calm, minimal workspace photography",
+      "lighting": "soft daylight from a window",
+      "camera": "eye-level, 50mm lens",
+      "rules": { "white_background": false, "min_fill": 0.30 }
+    }
+  }
+}

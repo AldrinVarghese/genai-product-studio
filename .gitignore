@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / build
+review-app/node_modules/
+review-app/dist/
+
+# Secrets — never commit API keys
+.env
+*.key
+
+# OS
+.DS_Store

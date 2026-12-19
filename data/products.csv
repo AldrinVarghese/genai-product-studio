@@ -1,0 +1,7 @@
+sku,product,category,color,template
+SKU-001,Steel Water Bottle,kitchen,#2E86AB,main_image_white
+SKU-002,Wireless Earbuds Case,electronics,#222222,main_image_white
+SKU-003,Ceramic Coffee Mug,kitchen,#C0392B,lifestyle_kitchen
+SKU-004,Running Shoe,fashion,#F39C12,lifestyle_outdoor
+SKU-005,Leather Wallet,fashion,#6E2C00,main_image_white
+SKU-006,Desk Lamp,home,#7D3C98,lifestyle_desk
